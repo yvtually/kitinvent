@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Jost", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Courier Prime", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-sand: #F2DFC4;
+  --color-cream: #FAF4E6;
+  --color-ink: #2D2621;
+  --color-ink-muted: #5F5349;
+  --color-terracotta: #C86D51;
+  --color-turquoise: #57A0A2;
+  --color-mustard: #E5B24C;
+  --color-mustard-soft: #F9EED2;
+  --color-vermilion: #C64333;
+  --color-vermilion-soft: #F9E2DC;
+  --color-sage: #6E8C6D;
+  --color-sage-soft: #E6EFE4;
+}
+
+@layer base {
+  html {
+    background-color: #F2DFC4;
+    color: #2D2621;
+    font-family: "Jost", ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #F2DFC4;
+    color: #2D2621;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font-family: inherit;
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  summary:focus-visible {
+    outline: 2px solid #C86D51;
+    outline-offset: 2px;
+  }
+}
+
+.ac-card {
+  background-color: #FAF4E6;
+  border: 2px solid #2D2621;
+  box-shadow: 3px 3px 0px #2D2621;
+}
+
+.ac-btn {
+  border: 2px solid #2D2621;
+  box-shadow: 2px 2px 0px #2D2621;
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 120ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 120ms ease;
+}
+
+.ac-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0px #2D2621;
+}
+
+.ac-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px #2D2621;
+}
+
+.ac-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.ac-stamp {
+  border: 2px solid #2D2621;
+  font-family: "Courier Prime", ui-monospace, monospace;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ac-btn {
+    transition: none;
+  }
+  .ac-btn:hover:not(:disabled),
+  .ac-btn:active:not(:disabled) {
+    transform: none;
+  }
+}

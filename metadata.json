@@ -1,0 +1,6 @@
+{
+  "name": "Asteroid City Pet Care & Stock Ledger",
+  "description": "A shared pet care checklist, medication scheduler, and stock tracker dashboard styled after Wes Anderson's Asteroid City (Asia/Singapore UTC+8).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
